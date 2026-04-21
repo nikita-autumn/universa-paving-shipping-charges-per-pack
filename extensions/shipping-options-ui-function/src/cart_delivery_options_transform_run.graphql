@@ -1,0 +1,13 @@
+query CartDeliveryOptionsTransformRunInput {
+  cart {
+    zipSlabApplied: attribute(key: "zip_slab_applied") {
+      value
+    }
+    deliveryGroups {
+      deliveryOptions {
+        handle
+        title
+      }
+    }
+  }
+}

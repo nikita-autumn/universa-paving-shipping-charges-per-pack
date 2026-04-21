@@ -1,0 +1,18 @@
+api_version = "2026-01"
+
+[[extensions]]
+name = "checkout shipping quote"
+handle = "checkout-shipping-quote"
+type = "ui_extension"
+uid = "570eff3a-2b96-328f-f73a-84fb6ab46036f523e890"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.shipping-option-list.render-after"
+
+[extensions.capabilities]
+api_access = true
+network_access = true
+
+[[extensions.capabilities.access_customer_data]]
+scopes = ["shipping"]
